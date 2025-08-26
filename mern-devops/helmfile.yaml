@@ -1,0 +1,6 @@
+releases:
+  - name: mern-app
+    namespace: default
+    chart: ./helm/mern-chart
+    values:
+      - ./helm/mern-chart/values.yaml

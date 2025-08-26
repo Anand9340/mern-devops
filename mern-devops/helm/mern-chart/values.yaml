@@ -1,0 +1,5 @@
+backend:
+  image: your-dockerhub-username/mern-backend:latest
+
+frontend:
+  image: your-dockerhub-username/mern-frontend:latest
